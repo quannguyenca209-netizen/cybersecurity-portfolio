@@ -28,7 +28,8 @@ Understand the fundamentals of offensive security by identifying and demonstrati
 
 ## Practical Experience
 
-I followed a guided exercise using DIRB to discover hidden pages within a simulated banking application called FakeBank. During the exercise, I discovered an insufficiently protected administrative page and demonstrated how improper access controls could allow unauthorized modification of an account balance within the simulation.
+I followed a guided exercise using DIRB to discover hidden pages within a simulated banking application called FakeBank. 
+During the exercise, I discovered an insufficiently protected administrative page and demonstrated how improper access controls could allow unauthorized modification of an account balance within the simulation.
 
 ## Security Recommendations
 
@@ -38,4 +39,5 @@ I would recommend implementing authentication to verify users' identities and au
 
 ## Personal Reflection
 
-This lab helped me understand how offensive security uses authorized attacks to identify weaknesses in systems before malicious attackers can exploit them. As someone currently working in banking, I found this exercise particularly relevant because it demonstrated the importance of protecting financial applications through proper access controls and user permissions.
+This lab helped me understand how offensive security uses authorized attacks to identify weaknesses in systems before malicious attackers can exploit them. 
+As someone currently working in banking, I found this exercise particularly relevant because it demonstrated the importance of protecting financial applications through proper access controls and user permissions.
