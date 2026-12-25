@@ -1,1 +1,41 @@
+# Lab 001 — Introduction to Offensive Security
 
+**Platform:** TryHackMe
+
+**Date:** December 24, 2026
+
+**Difficulty:** Beginner
+
+**Status:** Completed
+
+## Objective
+
+Understand the fundamentals of offensive security by identifying and demonstrating a vulnerability in a simulated banking application within an authorized learning environment.
+
+## Concepts Learned
+
+- Offensive security
+- Directory enumeration
+- Broken access control
+- Authentication and authorization
+- Role-based access control
+
+## Tools Used
+
+- DIRB
+- Linux terminal
+- Web browser
+
+## Practical Experience
+
+I followed a guided exercise using DIRB to discover hidden pages within a simulated banking application called FakeBank. During the exercise, I discovered an insufficiently protected administrative page and demonstrated how improper access controls could allow unauthorized modification of an account balance within the simulation.
+
+## Security Recommendations
+
+Hiding sensitive pages alone does not provide sufficient security because attackers may discover them.
+
+I would recommend implementing authentication to verify users' identities and authorization to ensure users can only access functions appropriate to their roles.
+
+## Personal Reflection
+
+This lab helped me understand how offensive security uses authorized attacks to identify weaknesses in systems before malicious attackers can exploit them. As someone currently working in banking, I found this exercise particularly relevant because it demonstrated the importance of protecting financial applications through proper access controls and user permissions.
